@@ -1,0 +1,1 @@
+<details><summary>Harremana ▾</summary><p><a href="#" data-contact-email data-contact-email-text>Idatzi Jonathan-i</a></p><p>Webgune honek Europako GDPR arauak jarraitzea du helburu, datuak grabatzen dituen analisi edo jarraipen cookierik gabe. Hobekuntzarik baduzu, jarri harremanetan Jonathan-ekin.</p></details>
